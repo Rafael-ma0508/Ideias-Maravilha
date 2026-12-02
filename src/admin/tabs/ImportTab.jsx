@@ -6,7 +6,7 @@ import { processImage } from "../imageProcessing.js";
 
 /* Importação única das fotos do site antigo (repositório público no GitHub).
    As avaliações antigas são copiadas pelo script SQL. Pode ser repetida sem criar duplicados. */
-const RAW = "https://raw.githubusercontent.com/Rafael-ma0508/Ideias-Maravilha/main/";
+const RAW = "https://raw.githubusercontent.com/Rafael-ma0508/Ideias-Maravilha/master/";
 const TOTAL = manifest.reduce((n, c) => n + c.files.length, 0);
 const WORKERS = 3;
 
